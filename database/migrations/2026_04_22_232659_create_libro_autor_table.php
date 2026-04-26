@@ -11,9 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('libro_autor', function (Blueprint $table) {
+        Schema::create('Libro_Autor', function (Blueprint $table) {
             $table->id();
-            
+
             $table->unsignedBigInteger('id_libro');
             $table->unsignedBigInteger('id_autor');
 
@@ -29,6 +29,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('libro_autor');
+        Schema::dropIfExists('Libro_Autor');
     }
 };

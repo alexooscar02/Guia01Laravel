@@ -9,14 +9,13 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
-   public function up(): void
+  public function up(): void
     {
-        Schema::create('libros', function (Blueprint $table) {
+        Schema::create('Libros', function (Blueprint $table) {
             $table->id();
             $table->string('titulo');
-            $table->integer('año_publicacion');
-            
-//foranea
+            $table->integer('anio_publicacion');
+
             $table->unsignedBigInteger('id_categoria');
             $table->foreign('id_categoria')->references('id')->on('categorias')->onDelete('cascade');
 
@@ -29,6 +28,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('libros');
+        Schema::dropIfExists('Libros');
     }
 };

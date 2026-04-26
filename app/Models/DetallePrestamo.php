@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class DetallePrestamo extends Model
 {
-    protected $table = 'detalle_prestamo';
+    protected $table = 'Detalle_Prestamo';
     protected $fillable = ['id_prestamo', 'id_libro'];
 
     public function prestamo()

@@ -11,15 +11,15 @@ return new class extends Migration
      */
   public function up(): void
 {
-    Schema::create('detalle_prestamo', function (Blueprint $table) {
+    Schema::create('Detalle_Prestamo', function (Blueprint $table) {
         $table->id();
-        
+
         $table->unsignedBigInteger('id_prestamo');
         $table->foreign('id_prestamo')->references('id')->on('prestamos')->onDelete('cascade');
-        
+
         $table->unsignedBigInteger('id_libro');
         $table->foreign('id_libro')->references('id')->on('libros')->onDelete('cascade');
-        
+
         $table->timestamps();
     });
 }
@@ -29,6 +29,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('detalle_prestamo');
+        Schema::dropIfExists('Detalle_Prestamo');
     }
 };

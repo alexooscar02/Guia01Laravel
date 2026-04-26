@@ -6,11 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Autor extends Model
 {
-    protected $table = 'autores';
+    protected $table = 'Autores';
     protected $fillable = ['nombre'];
 
     public function libros()
     {
-        return $this->belongsToMany(Libro::class, 'libro_autor', 'id_autor', 'id_libro');
+        return $this->belongsToMany(Libro::class, 'Libro_Autor', 'id_autor', 'id_libro');
     }
 }

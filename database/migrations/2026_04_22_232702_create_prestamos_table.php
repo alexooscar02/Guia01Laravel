@@ -11,15 +11,15 @@ return new class extends Migration
      */
    public function up(): void
 {
-    Schema::create('prestamos', function (Blueprint $table) {
+    Schema::create('Prestamos', function (Blueprint $table) {
         $table->id();
-        
+
         $table->unsignedBigInteger('id_usuario');
         $table->foreign('id_usuario')->references('id')->on('users')->onDelete('cascade');
-        
-        $table->date('fecha_prestamo'); 
-        $table->date('fecha_devolucion')->nullable(); 
-        
+
+        $table->date('fecha_prestamo');
+        $table->date('fecha_devolucion')->nullable();
+
         $table->timestamps();
     });
 }
@@ -29,6 +29,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('prestamos');
+        Schema::dropIfExists('Prestamos');
     }
 };
